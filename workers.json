@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Mario",
+    "hours": 38
+  },
+  {
+    "id": 2,
+    "name": "Luigi",
+    "hours": 38
+  },
+  {
+    "id": 3,
+    "name": "Giovanna",
+    "hours": 38
+  },
+  {
+    "id": 4,
+    "name": "Anna",
+    "hours": 38
+  },
+  {
+    "id": 5,
+    "name": "Paolo",
+    "hours": 30
+  },
+  {
+    "id": 6,
+    "name": "Francesca",
+    "hours": 30
+  },
+  {
+    "id": 7,
+    "name": "Luca",
+    "hours": 30
+  },
+  {
+    "id": 9,
+    "name": "Elena",
+    "hours": 24
+  },
+  {
+    "id": 10,
+    "name": "Chiara",
+    "hours": 24
+  },
+  {
+    "id": 11,
+    "name": "Stefano",
+    "hours": 38
+  }
+]
